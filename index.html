@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Sporty Zimowe</title>
+    <style>
+        html {
+            height: 100%;
+        }
+
+        body {
+            font-family: "Times New Roman", Times, serif;
+            background-color: #e0f2f1; 
+            margin: 0;
+            padding: 0;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        header {
+            padding: 0; 
+            width: 100%;
+        }
+
+        header img {
+            width: 100%;
+            height: 250px;
+        }
+
+        nav {
+            background-color: #2980b9;
+            padding: 12px 0;
+            border-bottom: 3px solid #1a5276;
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: white;
+        }
+
+        main {
+            flex: 1; 
+            display: flex;
+            max-width: 100%;
+            margin: 0 auto;
+            background-color: #ffffff;
+            width: 100%;
+        }
+
+        #sekcja-glowna {
+            flex: 2;
+            padding: 30px;
+            text-align: left;
+            border-right: 3px solid #2980b9;
+        }
+
+        #sekcja-glowna h2 {
+            font-size: 42px;
+            color: #2c3e50;
+            margin-top: 0;
+        }
+
+        #sekcja-glowna p {
+            font-size: 19px;
+            line-height: 1.5;
+        }
+
+        #zapisy-textarea {
+            width: 90%;
+            max-width: 500px;
+            height: 100px;
+            padding: 15px;
+            font-size: 17px;
+            border: 3px solid #2980b9;
+            font-family: inherit;
+            margin: 20px 0;
+            display: block;
+            resize: none;
+        }
+
+        aside {
+            flex: 1;
+            background-color: #a9cce3; 
+            padding: 20px;
+            text-align: left;
+        }
+
+        aside h3 {
+            font-size: 35px;
+            text-align: center;
+            color: #154360;
+            text-transform: uppercase;
+        }
+
+        aside ul {
+            list-style-type: "❄ "; 
+            padding-left: 25px;
+        }
+
+        aside li {
+            margin-bottom: 20px;
+            font-weight: bold;
+            font-size: 18px;
+            color: #1b4f72;
+        }
+
+        .btn-akcja {
+            background-color: #2980b9;
+            color: white;
+            padding: 15px 30px;
+            font-size: 22px;
+            font-weight: bold;
+            cursor: pointer;    
+            border: none;
+            box-shadow: 4px 4px 0px #154360;
+        }
+
+        .btn-akcja:hover {
+            background-color: #1a5276;
+        }
+
+        footer {
+            max-width: 100%;
+            background-color: #2c3e50; 
+            color: white;
+            padding: 20px;
+            border-top: 5px solid #2980b9;
+        }
+
+        footer h2 {
+            font-size: 24px;
+            margin: 0;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <img src="foto2.png" alt="Góry zimą">
+    </header>
+
+    <nav>
+        <a href="#">Narciarstwo</a> | 
+        <a href="#">Snowboard</a> | 
+        <a href="#">Skoki narciarskie</a> | 
+        <a href="#">Hokej</a> |
+        <a href="#">Wypożyczalnia</a>
+    </nav>
+
+    <main>
+        <section id="sekcja-glowna">
+            <h2>Poczuj mróz, poczuj wolność!</h2>
+            <p>Sezon zimowy 2026 właśnie się rozpoczął. Czy jesteś gotowy na podbój najwyższych szczytów? Nasza szkoła oferuje szkolenia od poziomu podstawowego po ekstremalne zjazdy freeride.</p>
+            
+            <p><strong>Zapisz się na szkolenie:</strong></p>
+            <textarea id="zapisy-textarea" placeholder="Wpisz swoje doświadczenie (np. jeżdżę 3 sezony, chcę podszkolić carving)..."></textarea>
+
+            <p>Nasza kadra to certyfikowani instruktorzy, którzy kochają śnieg tak samo jak Ty. Nie zwlekaj, liczba miejsc na turnusy feryjne jest ograniczona!</p>
+            
+            <button class="btn-akcja" onclick="alert('Zgłoszenie przyjęte! Przygotuj narty!')">REZERWUJ TERMIN</button>
+        </section>
+
+        <aside id="warunki-pogodowe">
+            <h3>Info ze stoku</h3>
+            <ul>
+                <li>Grubość pokrywy: 120 cm</li>
+                <li>Temperatura: -8°C</li>
+                <li>Wiatr: 5 km/h (słaby)</li>
+                <li>Trasy: 12/12 otwarte</li>
+                <li>Zagrożenie lawinowe: BRAK</li>
+            </ul>
+        </aside>
+    </main>
+
+    <footer>
+        <h2>Stacja Narciarska "Biały Szczyt" - Widzimy się na dole!</h2>
+    </footer>
+
+</body>
+</html>
